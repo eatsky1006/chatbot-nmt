@@ -289,5 +289,5 @@ Changelog
 
 ### v0.1
 - Initial commit, code for tutorial: https://pythonprogramming.net/chatbot-deep-learning-python-tensorflow/
-
+0x968d0f223ceb2f65195cadca2df8c7b4fd586759
 ----------
